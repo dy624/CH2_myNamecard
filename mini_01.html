@@ -1,0 +1,157 @@
+<!-- { "version": "0.2.0", "configurations": [ { "type": "chrome", "request":
+"launch", "name": "현재 열린 HTML 파일 브라우저로 열기", "url":
+"http://127.0.0.1:3000/${relativeFile}", "webRoot": "${workspaceFolder}" } ] } -->
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>자기소개서?</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h1><a href="#">김도연 (DoYeon kim)</a></h1>
+        <p>배우는 것을 좋아하지만 게으른 놈</p>
+        <a href="#a"> 기본정보 </a> | <a href="#b"> 소개 </a> |
+        <a href="#c"> 관심사 </a> | <a href="#d"> 취미 </a> |
+        <a href="#e"> 반려동물 </a> | <a href="#f"> 연락처 </a> |
+        <a href="#g"> 한마디 </a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="a">
+        <h2>기본 정보</h2>
+        <p>
+          <img
+            src="./images/KakaoTalk_20261130_143224603.jpg"
+            alt="나의 와꾸"
+            width="5"
+          />
+        </p>
+        <!-- 사진은 민망하니.. 직접 키워서 함 보시고 줄여주십쇼 -->
+        <p>
+          <b>이름</b> 김도연 <br />
+          <b>생일</b> 94.6.24 <br />
+          <b>MBTI</b> <abbr title="내향형, 직관형, 감정형, 인식형">INFP</abbr>
+          <br />
+          <b>지역</b> 신림동 <br />
+          <b>목표</b> 열심히 배워서 써먹기
+        </p>
+      </section>
+
+      <section id="b">
+        <h2>자기소개</h2>
+        <p>
+          안녕하세요 배우는 것을 좋아하지만 게으른 놈 <b>김도연</b>입니다.
+          현장직으로 살아오다가 몸뚱아리를 그만 쓰고 싶은 마음에 배우고자
+          왔습니다. "나는 나 자신을 알아야 한다." - 내 좌우명
+        </p>
+      </section>
+
+      <section id="c">
+        <h2>관심사</h2>
+        <ul>
+          <li>언제나 음악</li>
+        </ul>
+      </section>
+
+      <section id="d">
+        <h2>취미</h2>
+        <h3>혼자 코노</h3>
+        <p>혼자 코인 노래방에 가서 소리를 좀 지르고 오기</p>
+        <h3>사진 찍기</h3>
+        <p>
+          제가 산책하는 것을 좋아해서 보는 풍경들 사진으로 남기기 & 그리고
+          친구들과 사진 찍으러 가기
+        </p>
+      </section>
+
+      <section id="e">
+        <h2>반려라고 쓰지만 유튜브로 보는 동물</h2>
+        <p>키울 자신이 없고 강쥐와 고양이를 봅니다.</p>
+      </section>
+
+      <section id="f">
+        <h2>연락처</h2>
+        <address>
+          이메일: <a href="mailto:ehdus4624@gmail.com">ehdus4624@gmail.com</a>
+        </address>
+      </section>
+
+      <section id="g">
+        <h2>동기에게 한마디</h2>
+        <form action="#" method="post">
+          <fieldset>
+            <legend>방명록 남기기</legend>
+            <br />
+            <label for="A">닉네임</label>
+            <br />
+            <input type="text" id="A" name="name" placeholder="예: 가나다라" />
+            <br /><br />
+            <label for="B">내 첫인상은?</label><br />
+            <select id="B" name="B">
+              <option value="선택하세요" selected>선택하세요</option>
+              <option value="가">가</option>
+              <option value="나">나</option>
+              <option value="다">다</option>
+              <option value="라">라</option>
+            </select>
+            <br /><br />
+            <label for="C">응원 메시지</label><br />
+            <textarea
+              id="C"
+              name="응원"
+              rows="3"
+              cols="50"
+              placeholder="응원해줘라ㅋ"
+            ></textarea>
+            <br /><br />
+            <input
+              type="checkbox"
+              id="tech1"
+              name="techStack"
+              value="같이 스터디 하고 싶어요"
+            />
+            <label for="tech1">같이 스터디 하고 싶어요</label>
+            <br /><br />
+            <button type="submit">남기기</button>
+            <button type="reset">지우기</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <div class="home">
+        <div class="welcome">
+          <h2>Welcome to My Page!</h2>
+          <p>천천히, 하나씩 배워가는 중입니다. <br />편하게 둘러보고 가세요.</p>
+        </div>
+        <div class="cards">
+          <div class="card">
+            📖<br />
+            Learning <br />
+            배우는 즐거움
+          </div>
+          <div class="card">
+            💻<br />
+            Coding <br />
+            개발 공부
+          </div>
+          <div class="card">
+            🎵<br />
+            Life <br />
+            음악과 일상
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        <small> ©2026 김도연. 작성일: 2026-11-30 개선일: 2026-12-01 </small>
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,68 @@
+body {
+  font-family: "Malgun Gothic";
+  background-color: #e9d5ca;
+  line-height: 1.5;
+  color: #000000;
+}
+
+header {
+  background-color: #827397;
+  padding: 20px;
+  text-align: center;
+}
+
+section {
+  display: none;
+  padding: 20px;
+  background-color: #4d4c7d;
+  border-radius: 10px;
+  color: #ffffff;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  padding: 20px;
+  gap: 20px;
+}
+
+section:target {
+  display: block;
+}
+
+h1 a {
+  color: #000000;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: crimson;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+.welcome {
+  text-align: center;
+  font-size: 20px;
+  padding: 10%;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background-color: #0d0852d6;
+  padding: 2rem;
+  border-radius: 20px;
+  text-align: center;
+  color: #ffffff;
+}
+/* main 내부에 선택된 section이 존재하면 .home 화면을 숨긴다. )공백 필수 띄어쓰기 해라 제발 */
+main:has(section:target) .home {
+  display: none;
+}
