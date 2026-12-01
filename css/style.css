@@ -66,3 +66,4 @@ nav a {
 main:has(section:target) .home {
   display: none;
 }
+/* has 는 만들고 싶은 화면을 완성하기위해 어떤게 필요한지 G 센세께 물어봤습니다. */
