@@ -5,14 +5,17 @@
 // 오늘은 4단계까지
 
 const name = "이수영";
-const ageText = "17";
+const ageText = "17"; // "30", "70"
 const course = "수영기초";
 const day = "토";
 const isMember = true;
 const hasCoupon = true;
 
-console.log(`회원: ${name} / 나이: ${ageText} / 강좌: ${course} (${day}요일)`);
+console.log(
+  `회원: ${name} / 나이: ${ageText}세 / 강좌: ${course} (${day}요일)`,
+);
 
+// const 를 사용해도 ㄱㅊ
 let age = Number(ageText);
 console.log(typeof ageText, typeof age);
 
@@ -29,7 +32,7 @@ if (age <= 19) {
   ageGroup = "경로";
   baseFee = 30000;
 }
-console.log(`구분: ${ageGroup}/ 기본 요금: ${baseFee}원`);
+console.log(`구분: ${ageGroup} / 기본 요금: ${baseFee}원`);
 
 let dayGroup;
 let extraFee;
@@ -79,5 +82,62 @@ const members = [
   ["최하늘", "70", "일", false, true],
   ["박건강", "45", "수", false, false],
 ];
+members.push(["정우주", "abc", "월", false, false])
 
-console.table(members);
+
+let sum = 0;
+const fees = []
+let weekendCount = 0;
+
+// console.table(members);
+console.log(`=== 수강생별 월 수강료 ===`)
+for (const member of members) {
+  let NAN = Number(member[1]);
+
+  if (Number.isNaN(NAN)) {
+    console.log(`${member[0]}: 나이를 확인해 주세요`);
+    continue;
+  };
+  if (member[1] <= 19) {
+    ageGroup = "청소년";
+    baseFee = 40000;
+  } else if (member[1] <= 64) {
+    ageGroup = "성인";
+    baseFee = 60000;
+  } else {
+    ageGroup = "경로";
+    baseFee = 30000;
+  }
+  switch (member[2]) {
+    case "토":
+    case "일":
+      dayGroup = "주말반";
+      weekendCount++
+      extraFee = 5000;
+      break;
+    default:
+      dayGroup = "평일반";
+      extraFee = 0;
+  }
+  let memberFee = baseFee + extraFee;
+  if (member[3] === true) {
+    memberFee = Math.round(memberFee * 0.9);
+  }
+  if (member[3] && member[4]) {
+    memberFee -= 5000;
+  }
+  console.log(member[0], memberFee);
+  fees.push(memberFee);
+
+
+};
+for (const f of fees) {
+  sum += f;
+};
+
+console.log(`수강생 ${fees.length}명 합계 ${sum}원 · 평균 ${Math.round(sum / fees.length)}원`);
+console.log(`주말반 수강생: ${weekendCount}명`)
+// 합계(쉼표 표시): 184, 500원
+console.log(`합계(쉼표 표시): ${sum.toLocaleString("ko-KR")}원`)
+
+// 이건 어제 5단계 
